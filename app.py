@@ -15,7 +15,7 @@ def home():
     return f"""
     <html><head><title>Student Task Tracker</title></head>
     <body style='font-family:Arial; margin:40px'>
-      <h1>Student Task Track</h1>
+      <h1>Student Task Tracking</h1>
       <form method='post'>
         <input name='task' placeholder='Enter a task' required>
         <button type='submit'>Add Task</button>
