@@ -67,7 +67,7 @@
             <th>Actions</th>
         </tr>
 
-        {% for task in tasks %}
+        
 
         <tr>
 
@@ -87,11 +87,11 @@
 
             <td>
 
-                {% if task[4] == 0 %}
+                
                 <a href="/complete/{{ task[0] }}">
                     <button>Complete</button>
                 </a>
-                {% endif %}
+                
 
                 <a href="/delete/{{ task[0] }}">
                     <button class="delete">Delete</button>
@@ -101,7 +101,7 @@
 
         </tr>
 
-        {% endfor %}
+        
 
     </table>
 
