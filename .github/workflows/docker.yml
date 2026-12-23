@@ -28,5 +28,4 @@ jobs:
           context: .
           push: true
           tags: |
-            ${{ secrets.DOCKERHUB_USERNAME }}/student-task-tracker:latest
-            ${{ secrets.DOCKERHUB_USERNAME }}/student-task-tracker:v2
+            ${{ secrets.DOCKERHUB_USERNAME }}/kish7ore/studenttasktracer:v2
